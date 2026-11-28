@@ -12,6 +12,15 @@
       "bundleIdentifier": "com.yhjang.hihanaevo",
       "versions": [
         {
+          "version": "15.22",
+          "buildVersion": "22",
+          "date": "2026-11-28",
+          "localizedDescription": "• fix: SideStore 설치 실패(DeveloperPortalError 10) — 앱·위젯 기본 이름을 영문으로, 한국어 홈 화면 이름은 ko.lproj 로",
+          "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.22/HiHanaEvo.ipa",
+          "size": 1726314,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "15.21",
           "buildVersion": "21",
           "date": "2026-11-28",
@@ -34,11 +43,11 @@
         ],
         "privacy": {}
       },
-      "version": "15.21",
+      "version": "15.22",
       "date": "2026-11-28",
-      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.21/HiHanaEvo.ipa",
-      "size": 1725003,
-      "versionDescription": "• feat: 설정 '업데이트' — 최신 버전·바뀐 점, SideStore 소스 추가/열기; README 에 SideStore 설치·자동 배포 설정\n• feat: 실시간 일정 — 하루치 구간을 한 번에 올려 앱 없이도 다음 일정으로 넘어감, 8시간 전 자동 갱신, 다음 일과 시작에 예약 시작(iOS 26)\n• feat: 타임라인 보기(하루·한 주, 지금 선, 일정·게시글 표시), 아이패드 지원(사이드바)\n• feat: AI 요약을 폰 내장 AI(애플 인텔리전스)로 전환, 홈 '오늘 브리핑' 카드·AI 아침 알림\n• fix: 학사시스템 주소 변경 대응 (hh.hana.hs.kr → hi.hana.hs.kr)\n• feat: 빠른 예약 동시 신청에 타임별 최대 5회 재시도 추가\n• feat: 빠른 예약 — 저장한 자리를 그날 전 타임(평일1·2, 주말1·2·3)에 동시 신청\n• feat: 사람 찾기 정리 + 면학실 구역명 실제값 사용\n• debug: clrIdx 구역 선택자 스윕 — 어느 clrIdx가 1학년 면학실(다른 place_cd) 좌석을 주는지 탐색"
+      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.22/HiHanaEvo.ipa",
+      "size": 1726314,
+      "versionDescription": "• fix: SideStore 설치 실패(DeveloperPortalError 10) — 앱·위젯 기본 이름을 영문으로, 한국어 홈 화면 이름은 ko.lproj 로"
     }
   ]
 }
