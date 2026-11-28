@@ -12,6 +12,15 @@
       "bundleIdentifier": "com.yhjang.hihanaevo",
       "versions": [
         {
+          "version": "15.23",
+          "buildVersion": "23",
+          "date": "2026-11-28",
+          "localizedDescription": "• feat: 게시글 AI 요약·아침 브리핑을 원본 앱 개발자의 요약 서버(Claude)로 (허락 받음), 서버가 안 되면 폰 내장 AI 로 대신",
+          "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.23/HiHanaEvo.ipa",
+          "size": 1740473,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "15.22",
           "buildVersion": "22",
           "date": "2026-11-28",
@@ -43,11 +52,11 @@
         ],
         "privacy": {}
       },
-      "version": "15.22",
+      "version": "15.23",
       "date": "2026-11-28",
-      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.22/HiHanaEvo.ipa",
-      "size": 1726314,
-      "versionDescription": "• fix: SideStore 설치 실패(DeveloperPortalError 10) — 앱·위젯 기본 이름을 영문으로, 한국어 홈 화면 이름은 ko.lproj 로"
+      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.23/HiHanaEvo.ipa",
+      "size": 1740473,
+      "versionDescription": "• feat: 게시글 AI 요약·아침 브리핑을 원본 앱 개발자의 요약 서버(Claude)로 (허락 받음), 서버가 안 되면 폰 내장 AI 로 대신"
     }
   ]
 }
