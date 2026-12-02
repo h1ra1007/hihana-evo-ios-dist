@@ -12,6 +12,15 @@
       "bundleIdentifier": "com.yhjang.hihanaevo",
       "versions": [
         {
+          "version": "15.26",
+          "buildVersion": "26",
+          "date": "2026-12-02",
+          "localizedDescription": "• fix: 심야면학 화면을 오픈 전에 열어 두면 오픈 시각이 지나도 자리를 누를 수 없던 문제 + 심야 정각 자동 신청",
+          "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.26/HiHanaEvo.ipa",
+          "size": 1820215,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "15.25",
           "buildVersion": "25",
           "date": "2026-12-02",
@@ -70,11 +79,11 @@
         ],
         "privacy": {}
       },
-      "version": "15.25",
+      "version": "15.26",
       "date": "2026-12-02",
-      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.25/HiHanaEvo.ipa",
-      "size": 1782096,
-      "versionDescription": "• feat: 정각 신청 — 서버 시계 정밀 측정, 연결 미리 열기, 타임당 시각을 달리한 여러 발"
+      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.26/HiHanaEvo.ipa",
+      "size": 1820215,
+      "versionDescription": "• fix: 심야면학 화면을 오픈 전에 열어 두면 오픈 시각이 지나도 자리를 누를 수 없던 문제 + 심야 정각 자동 신청"
     }
   ]
 }
