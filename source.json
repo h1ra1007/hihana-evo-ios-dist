@@ -12,6 +12,15 @@
       "bundleIdentifier": "com.yhjang.hihanaevo",
       "versions": [
         {
+          "version": "15.25",
+          "buildVersion": "25",
+          "date": "2026-12-02",
+          "localizedDescription": "• feat: 정각 신청 — 서버 시계 정밀 측정, 연결 미리 열기, 타임당 시각을 달리한 여러 발",
+          "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.25/HiHanaEvo.ipa",
+          "size": 1782096,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "15.24",
           "buildVersion": "24",
           "date": "2026-12-01",
@@ -61,11 +70,11 @@
         ],
         "privacy": {}
       },
-      "version": "15.24",
-      "date": "2026-12-01",
-      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.24/HiHanaEvo.ipa",
-      "size": 1764588,
-      "versionDescription": "• feat: 도서관 빠른 예약 가속 + 정각 자동 신청"
+      "version": "15.25",
+      "date": "2026-12-02",
+      "downloadURL": "https://github.com/h1ra1007/hihana-evo-ios-dist/releases/download/v15.25/HiHanaEvo.ipa",
+      "size": 1782096,
+      "versionDescription": "• feat: 정각 신청 — 서버 시계 정밀 측정, 연결 미리 열기, 타임당 시각을 달리한 여러 발"
     }
   ]
 }
